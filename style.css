@@ -1,0 +1,273 @@
+header {
+    background: rgba(5, 98, 160, 0.822);
+    padding: 20px 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.header__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header__list {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.logo {
+    width: 150px;
+    height: 100px;
+}
+
+.header__link {
+    text-decoration: none;
+    background: rgb(5, 98, 160, 0.822);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: 0px;
+}
+
+.header__link:hover {
+    color: rgb(229, 255, 0);
+    transition: .5s ease-in-out;
+}
+
+.hero-block {
+    background: rgb(60, 50, 70);
+    padding: 40px 10px;
+}
+
+.hero-block__container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-block__title {
+    color: aqua;
+    font-size: 30px;
+    font-weight: 400;
+    letter-spacing: 0px;
+}
+
+.hero-block__btn {
+    border-radius: 4px;
+    background: rgba(5, 98, 160, 0.822);
+    padding: 14px;
+    width: 220px;
+    color: aqua;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: 0px;
+}
+
+.about {
+    background-color: rgba(12, 187, 91, 0.884);
+    padding: 40px 10px;
+}
+
+.subbtitle {
+    color: rgb(255, 230, 0);
+    font-family: Inter;
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 58px;
+    letter-spacing: 0px;
+    text-align: center;
+    display: flex;
+}
+
+.about__container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.about__text {
+    color: rgb(0, 0, 0);
+    font-family: Inter;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 34px;
+    letter-spacing: 0px;
+
+}
+
+.main_video {
+    width: 720px;
+    height: 405px;
+    border-radius: 29px;
+    border: 45px solid rgba(186, 38, 38);
+}
+
+.video {
+    text-align: center;
+    background: rgba(255, 0, 0, 1);
+    padding: 50px 0;
+}
+
+.video_title {
+    color: rgba(228, 228, 228, 1);
+    font-family: Inter;
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 58px;
+    letter-spacing: 0px;
+    text-align: center;
+}
+
+.gallery_list {
+    max-width: 1250px;
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+    justify-content: space-between;
+    list-style: none;
+}
+
+.gallery_item {
+    width: 600px;
+}
+
+.galler_img {
+    width: 100%;
+}
+
+.gallery {
+    padding: 50px 0;
+    background: rgb(0, 255, 98);
+}
+
+.gallery_title {
+    text-align: center;
+    font-size: 48px;
+}
+
+.container_footer {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.footer_list {
+    display: flex;
+    list-style: none;
+    width: 140px;
+    margin: 0;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer {
+    background: rgb(255, 100, 100);
+}
+
+.footer_img {
+    width: 50px;
+
+}
+
+.footer_title {
+    color: rgba(228, 228, 228, 1);
+    font-family: Inter;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.memasek_img {
+    width: 500px;
+    height: 500px;
+    padding: 5px;
+
+
+}
+
+.memasek_list {
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+    justify-content: space-between;
+    list-style: none;
+    padding: 15px;
+}
+
+.main_texto {
+    margin: auto;
+    font-size: 30px;
+    padding: 50px;
+}
+
+.gal {
+    color: rgb(255, 0, 0);
+    background-color: aquamarine;
+}
+
+@media (max-width: 360px) {
+    .header__list {
+        display: none;
+    }
+
+    .burger {
+        display: block;
+        background-color: transparent;
+        border: none;
+    }
+
+    .container_header {
+        max-width: 320px;
+        justify-content: space-between;
+    }
+
+    .hero-block__container {
+        display: block;
+        text-align: center;
+    }
+
+    .hero-block__img {
+        width: 300px;
+    }
+
+    .about__container {
+        flex-direction: column-reverse;
+        width: 320px;
+    }
+
+    .about__img {
+        width: 300px;
+    }
+
+    .main_video {
+        width: 240px;
+        height: 146px;
+        border-radius: 15px;
+        border: 15px solid rgb(45, 255, 115);
+    }
+    .gallery_list{
+        padding: 0;
+    }
+    .gallery_img{
+        width: 100%;
+    }
+    .container_footer{
+        display: block;
+        text-align: center;
+    }
+    .footer_list{
+        margin: auto;
+        padding: 0;
+    }
+}
